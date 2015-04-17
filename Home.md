@@ -4,9 +4,6 @@
 
 ### `Cape.*`
 
-* Remove dependencies on jQuery. $(this).serializeArray`.
-* Adopt a more *modern* build method.
-* Headless test using `jsdom`.
 * Write API docs.
 * Write tutorials.
 
