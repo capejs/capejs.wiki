@@ -1,4 +1,4 @@
-# CapeJS WIKI
+# Cape.JS WIKI
 
 ## TODO LIST
 
