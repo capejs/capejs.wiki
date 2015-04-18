@@ -21,6 +21,7 @@
 
 * Change the format of `#match` method's first argument from `component#action` to `namespace/component`.
 * Deep nesting of namespaces.
+* Add `#historyBack` that calls `window.history.back()`. See [#7](https://github.com/oiax/capejs/pull/7)
 
 ### `Cape.RoutingMapper`
 
