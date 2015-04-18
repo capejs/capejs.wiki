@@ -11,9 +11,9 @@
 
 ### `Cape.MarkupBuilder`
 
-* Change `labelFor` to take field name instead of element id.
-* Set `id` attribute to the form controls.
-* Alias `sp` to `space` method.
+* Add `#labelOf` to create a `label` node with appropriate `for` attribute. When `'gender'` is given as its first argument, it sets `'field-gender'` to the `for` attribute of `label` node. If the form has a name like `'alpha'`, the value of `for` attribute should be `'alpha-field-gender'`.
+* `#textField`, `#textareaField`, `#checkBox`, `#radioButton`, and `#selectBox` should set the element's `id` attribute according to the naming rule of `#labelOf`.
+* Alias `#sp` to `#space` method.
 
 ### `Cape.DataStore`
 
