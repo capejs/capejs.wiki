@@ -19,6 +19,7 @@
 
 ### `Cape.Router`
 
+* Change the format of `#match` method's first argument from `component#action` to `namespace/component`.
 * Deep nesting of namespaces.
 
 ### `Cape.RoutingMapper`
