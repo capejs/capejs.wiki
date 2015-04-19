@@ -18,13 +18,13 @@ router.draw(function(m) {
   //   'articles/new' => Articles.Form (*)
   //   'articles/:id/edit' => Articles.Form (*)
   // (*) The component 'Articles.Form' is shared by two pages.
-  m.list('articles');
+  m.many('articles');
   // Define three routes:
   //   'home_address' => to HomeAddress.Content
   //   'home_address/new' => HomeAddress.Form (*)
   //   'home_address/edit' => HomeAddress.Form (*)
   // (*) The component 'HomeAddress.Form' is shared by two pages.
-  m.single('home_address');
+  m.one('home_address');
   // Define nine routes
   //   'books' => Books.List
   //   'books/:id' => Books.Item
@@ -35,14 +35,14 @@ router.draw(function(m) {
   //   'books/:book_id/reviews/:id' => Reviews.Item
   //   'books/:book_id/reviews/new' => Reviews.Form
   //   'books/:book_id/reviews/:id/edit' => Reviews.Form
-  m.list('books', { except: [ 'new', 'edit' ]}, function(m) {
+  m.many('books', { except: [ 'new', 'edit' ]}, function(m) {
     m.collection('selected');
     m.member('summary', 'info');
-    m.list('reviews');
+    m.many('reviews');
   });
   // Define a route
   //   'announcements' => Announcements.List
-  m.list('announcements', { only: [ 'list' ]});
+  m.many('announcements', { only: [ 'list' ]});
   // Define a namespace
   m.namespace('admin', function(m) {
     // Connects 'admin' to Admin.Top.Index.
@@ -54,7 +54,7 @@ router.draw(function(m) {
     //   'admin/articles/:id' => Admin.Articles.Item
     //   'admin/articles/new' => Admin.Articles.Form
     //   'admin/articles/:id/edit' => Admin.Articles.Form
-    m.list('articles');
+    m.many('articles');
   })
 })
 ```
