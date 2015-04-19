@@ -7,8 +7,6 @@
 
 ## Cape.Component
 
-* Partials.
-
 ## Cape.MarkupBuilder
 
 ## Cape.DataStore
