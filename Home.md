@@ -36,18 +36,32 @@ mapper.draw(function(m) {
   //   'articles/:id' => Articles.Item
   //   'articles/new' => Articles.Form (*)
   //   'articles/:id/edit' => Articles.Form (*)
-  // (*) The component 'Articles.Form' is shared by 'new' and 'edit' pages.
+  // (*) The component 'Articles.Form' is shared by two pages.
   m.list('articles');
   // Defines three routes:
   //   'home_address' => to HomeAddress.Content
   //   'home_address/new' => HomeAddress.Form (*)
   //   'home_address/edit' => HomeAddress.Form (*)
-  // (*) The component 'HomeAddress.Form' is shared by 'new' and 'edit' pages.
-  m.list('books', { except: [ 'new', 'edit' ]});
+  // (*) The component 'HomeAddress.Form' is shared by two pages.
+  m.list('books', { except: [ 'new', 'edit' ]}, function(m) {
+    // Defines four routes:
+    //   'books/:book_id/reviews' => Reviews.List
+    //   'books/:book_id/reviews/:id' => Reviews.Item
+    //   'books/:book_id/reviews/new' => Reviews.Form
+    //   'books/:book_id/reviews/:id/edit' => Reviews.Form
+    m.list('reviews');
+  });
   m.list('announcements', { only: [ 'list' ]});
   m.namespace('admin', { path: 'adm' }, function(m) {
-    m.root('top.index'); // Connects 'adm' to Admin.Top.Index.
-    m.page('help', 'docs.help'); // Connects 'adm/help' to Admin.Docs.Help.
+    // Connects 'adm' to Admin.Top.Index.
+    m.root('top.index');
+    // Connects 'adm/help' to Admin.Docs.Help.
+    m.page('help', 'docs.help');
+    // Defines four routes:
+    //   'adm/articles' => to Admin.Articles.List
+    //   'adm/articles/:id' => Admin.Articles.Item
+    //   'adm/articles/new' => Admin.Articles.Form
+    //   'adm/articles/:id/edit' => Admin.Articles.Form
     m.list('articles');
   })
 })
