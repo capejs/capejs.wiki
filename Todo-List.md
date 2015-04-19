@@ -1,14 +1,11 @@
-## TODO LIST
+# Cape.JS Todo List
 
-### `Cape.*`
+## Cape.*
 
 * Write API docs.
 * Write tutorials.
 
-### `Cape.Component`
-# Cape.JS Todo List
-
-## Cape.*
+## Cape.Component
 
 ## Cape.MarkupBuilder
 
