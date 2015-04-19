@@ -30,7 +30,7 @@ mapper.draw(function(m) {
   m.root('top.index');
   m.page('help', 'docs.help');
   // Same as m.page('docs/about', 'docs.about').
-  m.page('docs/about);
+  m.page('docs/about');
   // Defines four routes:
   //   'articles' => to Articles.List
   //   'articles/:id' => Articles.Item
