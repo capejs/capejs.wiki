@@ -1,4 +1,6 @@
-# New API of Cape.RoutingMapper (Proposal)
+# New API of Cape.RoutingMapper
+
+This is still a proposal.
 
 ```javascript
 var router = new Cape.Router();
