@@ -26,7 +26,8 @@
 ## New API of `Cape.RoutingMapper` (Proposal)
 
 ```javascript
-mapper.draw(function(m) {
+var router = new Cape.Router();
+router.draw(function(m) {
   // Define a route for empty hash.
   m.root('top.index');
   // Define a route from 'help' => Docs.Help.
