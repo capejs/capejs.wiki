@@ -24,7 +24,7 @@ router.draw(function(m) {
   //   'home_address/new' => HomeAddress.Form (*)
   //   'home_address/edit' => HomeAddress.Form (*)
   // (*) The component 'HomeAddress.Form' is shared by two pages.
-  m.singular('home_address');
+  m.single('home_address');
   // Define eight routes
   //   'books' => Books.List
   //   'books/:id' => Books.Item
