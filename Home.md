@@ -29,15 +29,22 @@
 mapper.draw(function(m) {
   m.root('top.index');
   m.page('help', 'docs.help');
-  m.page('docs/about); // Same as m.page('docs/about', 'docs.about').
-  m.list('articles'); // Defines routes to Articles.List, Articles.Item, and Articles.Form.
-                      // Connects 'articles' to Articles.List.
-                      // Connects 'articles/:id' to Articles.Item.
-                      // Connects 'articles/:id/edit' and 'articles/new' to Articles.Form.
-  m.item('home_address'); // Defines routes to HomeAddress.Content and HomeAddress.Form
-                          // Connects 'home_address' to HomeAddress.Content.
-                          // Connects 'home_address/new' and 'home_address/edit' to HomeAddress.Form.
+  // Same as m.page('docs/about', 'docs.about').
+  m.page('docs/about);
+  // Defines four routes:
+  //   'articles' => to Articles.List
+  //   'articles/:id' => Articles.Item
+  //   'articles/new' => Articles.Form (*)
+  //   'articles/:id/edit' => Articles.Form (*)
+  // (*) The component 'Articles.Form' is shared by 'new' and 'edit' pages.
+  m.list('articles');
+  // Defines three routes:
+  //   'home_address' => to HomeAddress.Content
+  //   'home_address/new' => HomeAddress.Form (*)
+  //   'home_address/edit' => HomeAddress.Form (*)
+  // (*) The component 'HomeAddress.Form' is shared by 'new' and 'edit' pages.
   m.list('books', { except: [ 'new', 'edit' ]});
+  m.list('announcements', { only: [ 'list' ]});
   m.namespace('admin', { path: 'adm' }, function(m) {
     m.root('top.index'); // Connects 'adm' to Admin.Top.Index.
     m.page('help', 'docs.help'); // Connects 'adm/help' to Admin.Docs.Help.
