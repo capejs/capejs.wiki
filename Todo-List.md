@@ -13,6 +13,7 @@
 
 ## Cape.Router
 
+* [[New Routing API]]
 * Add `#historyBack` that calls `window.history.back()`. See [#7](https://github.com/oiax/capejs/pull/7)
 
 ## Cape.RoutingMapper
