@@ -8,10 +8,10 @@ router.draw(function(m) {
   // Define a route for empty hash.
   m.root('top.index');
   // Define a route from 'help' => Docs.Help.
-  m.page('help', 'docs.help');
+  m.match('help', 'docs.help');
   // Define a route from 'docs/about' => Docs.About.
   // Same as m.page('docs/about', 'docs.about').
-  m.page('docs/about');
+  m.match('docs/about');
   // Define four routes:
   //   'articles' => to Articles.List
   //   'articles/:id' => Articles.Item
@@ -48,7 +48,7 @@ router.draw(function(m) {
     // Connects 'admin' to Admin.Top.Index.
     m.root('top.index');
     // Connects 'admin/help' to Admin.Docs.Help.
-    m.page('help', 'docs.help');
+    m.match('help', 'docs.help');
     // Define four routes:
     //   'admin/articles' => to Admin.Articles.List
     //   'admin/articles/:id' => Admin.Articles.Item
