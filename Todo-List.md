@@ -9,8 +9,6 @@
 
 ## Cape.MarkupBuilder
 
-* Add `#formFor`.
-
 ## Cape.DataStore
 
 ## Cape.Router
