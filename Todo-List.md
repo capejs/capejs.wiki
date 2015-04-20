@@ -17,3 +17,7 @@
 * Add `#historyBack` that calls `window.history.back()`. See [#7](https://github.com/oiax/capejs/pull/7)
 
 ## Cape.RoutingMapper
+
+## Todo List (v1.1)
+
+* Rails like named routes and `MarkupBuilder#linkTo(label, [obj, obj, ...])`.
