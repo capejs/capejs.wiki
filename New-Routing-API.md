@@ -23,7 +23,7 @@ router.draw(function(m) {
   //   'home_address' => to HomeAddress.Content
   //   'home_address/new' => HomeAddress.Form (*)
   //   'home_address/edit' => HomeAddress.Form (*)
-  // (*) The component 'HomeAddress.Form' is shared by two pages.
+  // (*) The component 'HomeAddress.Form' is shared by two actions.
   m.one('home_address');
   // Define ten routes
   //   'books' => Books.List
@@ -91,4 +91,16 @@ then the route has following properties:
 * `container` -- `'admin.passwords'`
 * `component` -- `'form'`
 
+## Another proposal
 
+```javascript
+var router = new Cape.Router();
+router.draw(function(m) {
+  // Define four routes:
+  //   'articles' => to Articles.List
+  //   'articles/:id' => Articles.Item
+  //   'articles/form' => Articles.Form
+  //   'articles/:id/form' => Articles.Form
+  m.many('articles');
+})
+```
