@@ -69,3 +69,26 @@ router.draw(function(m) {
   })
 })
 ```
+
+If we define a route with
+
+```javascript
+var router = new Cape.Router();
+router.draw(function(m) {
+  m.namespace('admin', function(m) {
+    m.many('members', { only: [] }, function(m) {
+      m.many('passwords', { only: 'edit' }
+    })
+  })
+})
+```
+
+then the route has following properties:
+
+* `namespace -- admin`
+* `resource -- members/passwords`
+* `action -- edit`
+* `container -- admin.passwords`
+* `component -- form`
+
+
