@@ -40,8 +40,14 @@ router.draw(function(m) {
     m.element('summary', 'info');
     m.many('reviews');
   });
+  // Define four routes
+  //   'account' => 'Accounts.Item'
+  //   'account/edit' => 'Accounts.Form'
+  //   'account/summary' => 'Accounts.Summary'
+  //   'account/emails'  => 'Emails.List'
   m.one('account', { only: ['show', 'edit'] }, function(m) {
     m.view('summary');
+    m.many('emails', { only: ['index'] });
   });
   // Define a route
   //   'announcements' => Announcements.List
