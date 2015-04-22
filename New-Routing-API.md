@@ -102,5 +102,9 @@ router.draw(function(m) {
   //   'articles/form' => Articles.Form
   //   'articles/:id/form' => Articles.Form
   m.many('articles');
+  // Define two routes:
+  //   'home_address' => to HomeAddress.Content
+  //   'home_address/form' => HomeAddress.Form
+  m.one('home_address');
 })
 ```
