@@ -25,12 +25,13 @@ router.draw(function(m) {
   //   'home_address/edit' => HomeAddress.Form (*)
   // (*) The component 'HomeAddress.Form' is shared by two pages.
   m.one('home_address');
-  // Define nine routes
+  // Define ten routes
   //   'books' => Books.List
   //   'books/:id' => Books.Item
   //   'books/selected' => Books.Selected
   //   'books/:id/summary' => Books.Summary
   //   'books/:id/info' => Books.Info
+  //   'books/new/quick' => Books.Quick
   //   'books/:book_id/reviews' => Reviews.List
   //   'books/:book_id/reviews/:id' => Reviews.Item
   //   'books/:book_id/reviews/new' => Reviews.Form
@@ -38,6 +39,7 @@ router.draw(function(m) {
   m.many('books', { except: [ 'new', 'edit' ] }, function(m) {
     m.collection('selected');
     m.element('summary', 'info');
+    m.new('quick');
     m.many('reviews');
   });
   // Define four routes
