@@ -2,7 +2,6 @@
 
 ## Cape.*
 
-* Flash like that of Rails.
 * Write API docs.
 * Write tutorials.
 
