@@ -2,6 +2,7 @@
 
 ## Cape.*
 
+* Debug mode.
 * Write API docs.
 * Write tutorials.
 
@@ -14,7 +15,7 @@
 ## Cape.Router
 
 * Allow users to set the root container (default: window).
-* Do not mount component twice when `#navigation` is called.
+* Allow users to see the list of routes (debug mode).
 * Write tests on before navigation callbacks.
 * Add `#historyBack` that calls `window.history.back()`. See [#7](https://github.com/oiax/capejs/pull/7)
 
