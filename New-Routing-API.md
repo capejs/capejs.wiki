@@ -38,7 +38,7 @@ router.draw(function(m) {
   //   'books/:book_id/reviews/:id/edit' => Reviews.Form
   m.many('books', { except: [ 'new', 'edit' ] }, function(m) {
     m.collection('selected');
-    m.element('summary', 'info');
+    m.member('summary', 'info');
     m.new('quick');
     m.many('reviews');
   });
