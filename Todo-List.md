@@ -2,7 +2,6 @@
 
 ## Cape.*
 
-* Add `Cape.merge` for mix-in.
 * Write API docs.
 * Write tutorials.
 
