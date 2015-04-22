@@ -41,7 +41,7 @@ router.draw(function(m) {
     m.many('reviews');
   });
   m.one('account', { only: ['show', 'edit'] }, function(m) {
-    m.its('summary');
+    m.view('summary');
   });
   // Define a route
   //   'announcements' => Announcements.List
