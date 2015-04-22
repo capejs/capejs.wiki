@@ -2,6 +2,7 @@
 
 ## Cape.*
 
+* Add `Cape.merge` for mix-in.
 * Write API docs.
 * Write tutorials.
 
@@ -13,7 +14,7 @@
 
 ## Cape.Router
 
-* [[New Routing API]]
+* Do not mount component twice when `#navigation` is called.
 * Write tests on before navigation callbacks.
 * Add `#historyBack` that calls `window.history.back()`. See [#7](https://github.com/oiax/capejs/pull/7)
 
