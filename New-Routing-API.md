@@ -85,10 +85,10 @@ router.draw(function(m) {
 
 then the route has following properties:
 
-* `namespace -- admin`
-* `resource -- members/passwords`
-* `action -- edit`
-* `container -- admin.passwords`
-* `component -- form`
+* `namespace` -- `'admin'`
+* `resource` -- `'members/passwords'`
+* `action` -- `'edit'`
+* `container` -- `'admin.passwords'`
+* `component` -- `'form'`
 
 
