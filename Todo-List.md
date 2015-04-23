@@ -23,4 +23,4 @@
 
 ## Todo List (v1.1)
 
-* Rails like named routes and `MarkupBuilder#linkTo(label, [obj, obj, ...])`.
+* Rails like named routes and `Router#navigate(obj, obj, ...)`.
