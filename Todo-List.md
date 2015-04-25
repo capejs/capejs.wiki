@@ -15,6 +15,8 @@
 ## Cape.MarkupBuilder
 
 * Add `#style` method which allows users to specify styles cumulatively.
+* Allow `#attr`, `#class`, `#data`, `#style` to take an object as the first argument to 
+  set several values at a time.
 
 ## Cape.DataStore
 
