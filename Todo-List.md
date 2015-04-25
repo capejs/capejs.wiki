@@ -9,12 +9,19 @@
 
 ## Cape.Component
 
+* The `#mount` method should take a route object as its second argument.
+* Add `#reload` method which take a route object as its first argument.
+
 ## Cape.MarkupBuilder
 
 ## Cape.DataStore
 
+* Add `#reload` method which take a route object as its first argument.
+
 ## Cape.Router
 
+* Pass current route object to the component to be mounted.
+* Pass current route object to the components when `#notify` is called.
 * Allow the URL hash to include query part such as `?name=John&page=3`
 * Allow users to see the list of routes (debug mode).
 * Write tests on before navigation callbacks.
