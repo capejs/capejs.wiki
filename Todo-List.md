@@ -22,6 +22,7 @@
 
 ## Cape.Router
 
+* Remove these properties: `params`, `namespace`, `resource`, `action`, `container`, `component`, `wait`.
 * Pass current route object to the component to be mounted.
 * Pass current route object to the components when `#notify` is called.
 * Allow the URL hash to include query part such as `?name=John&page=3`
