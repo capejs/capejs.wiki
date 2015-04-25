@@ -14,6 +14,8 @@
 
 ## Cape.MarkupBuilder
 
+* Add `#style` method which allows users to specify styles cumulatively.
+
 ## Cape.DataStore
 
 * Add `#reload` method which take a route object as its first argument.
