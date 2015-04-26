@@ -12,7 +12,6 @@
 * The `#mount` method should take a `Request` (or `Navigation`) object as its second argument.
 * Add `#reload` method which take a `Request` object as its first argument.
 * The `#val(key, value)` method should call refresh() if the object has been mounted.
-  We could change the value of form controls directly by DOM manipulation.
 * Allow the `#val` method to take an object as a attribute set.
 * Make `#refresh` private.
 * Add `#state` to get/set values of state (like React).
