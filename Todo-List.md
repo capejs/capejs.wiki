@@ -15,7 +15,7 @@
 * Allow the `#val` method to take an object as a attribute set.
 * Make `#refresh` private.
 * Add `#state` to get/set values of state (like React).
-* Thread safety on refresh(). -- Not necessary, maybe. See [https://developer.mozilla.org/en-US/docs/Web/JavaScript/EventLoop](EventLoop).
+* Thread safety on refresh(). -- Not necessary, maybe. See [EventLoop](https://developer.mozilla.org/en-US/docs/Web/JavaScript/EventLoop).
 
 ```
     for (var key in options) {
