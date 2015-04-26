@@ -9,8 +9,21 @@
 
 ## Cape.Component
 
-* The `#mount` method should take a route object as its second argument.
-* Add `#reload` method which take a route object as its first argument.
+* The `#mount` method should take a `Request` (or `Navigation`) object as its second argument.
+* Add `#reload` method which take a `Request` object as its first argument.
+* The `#val(key, value)` method should call refresh();
+* Allow the `#val` method to take an object as a attribute set.
+* Make `#refresh` private.
+* Add `#state` to get/set values of state (like React).
+* Thread safety on refresh().
+
+```
+    for (var key in options) {
+      if (typeof options[key] === 'function') {
+        options[key] = options[key].bind(Cape.clone(this.main.component))
+      }
+    }
+```
 
 ## Cape.MarkupBuilder
 
