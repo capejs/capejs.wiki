@@ -14,7 +14,8 @@
 * The `#val(key, value)` method should call refresh() if the object has been mounted.
 * Allow the `#val` method to take an object as a attribute set.
 * Make `#refresh` private.
-* Add `#state` to get/set values of state (like React).
+* Add `state` property to hold private data (like React).
+* Add `#setState` to set values of `state` property (like React).
 * Thread safety on refresh(). -- Not necessary, maybe. See [EventLoop](https://developer.mozilla.org/en-US/docs/Web/JavaScript/EventLoop).
 
 ```
