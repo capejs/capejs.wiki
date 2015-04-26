@@ -9,8 +9,8 @@
 
 ## Cape.Component
 
-* The `#mount` method should take a `Request` (or `Navigation`) object as its second argument.
-* Add `#reload` method which take a `Request` object as its first argument.
+* The `#mount` method should take a `Navigation` object as its second argument.
+* Add `#reload` method which take a `Navigation` object as its first argument.
 * ~~The `#val(key, value)` method should call refresh() if the object has been mounted.~~
 * Allow the `#val` method to take an object as a attribute set.
 * ~~Make `#refresh` private.~~
@@ -41,8 +41,8 @@
 ## Cape.Router
 
 * Remove these properties: `params`, `namespace`, `resource`, `action`, `container`, `component`, `wait`.
-* Pass current route object to the component to be mounted.
-* Pass current route object to the components when `#notify` is called.
+* Pass a `Navigation` object to the component to be mounted.
+* Pass a `Navigation` object to the components when `#notify` is called.
 * Allow the URL hash to include query part such as `?name=John&page=3`
 * Allow users to see the list of routes (debug mode).
 * Write tests on before navigation callbacks.
@@ -50,6 +50,9 @@
 
 ## Cape.RoutingMapper
 
+## Cape.Navigation
+
+* New class. This holds these properties: `params`, `namespace`, `resource`, `action`, `container`, `component`, `wait`.
 ## Todo List (v1.1)
 
 * Rails like named routes and `Router#navigate(obj, obj, ...)`.
