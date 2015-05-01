@@ -3,7 +3,6 @@
 ## Cape.*
 
 * **Test on IE!**
-* Move `session` property to `Cape.Router`
 * Debug mode.
 * Write API docs.
 * Write tutorials.
