@@ -9,8 +9,6 @@
 
 ## Cape.Component
 
-* Allow the `#val` method to take an object as a attribute set.
-
 ## Cape.MarkupBuilder
 
 ## Cape.DataStore
