@@ -15,6 +15,7 @@
 
 ## Cape.Router
 
+* The name of property `session` should be changed. `status` maybe?
 * Allow users to see the list of routes (debug mode).
 * Write tests on before navigation callbacks.
 * Add `#historyBack` that calls `window.history.back()`. See [#7](https://github.com/oiax/capejs/pull/7)
