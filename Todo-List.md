@@ -3,6 +3,7 @@
 ## Cape.*
 
 * **Test on IE!**
+* Setup Travis CI.
 * Debug mode.
 * Write API docs.
 * Write tutorials.
