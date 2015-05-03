@@ -2,6 +2,7 @@
 
 ## Cape.*
 
+* Include https://github.com/taylorhakes/promise-polyfill
 * **Test on IE!**
 * Setup Travis CI.
 * Debug mode.
