@@ -2,8 +2,6 @@
 
 ## Cape.*
 
-* Include https://github.com/taylorhakes/promise-polyfill
-* **Test on IE!**
 * Setup Travis CI.
 * Debug mode.
 * Write API docs.
@@ -12,6 +10,12 @@
 ## Cape.Component
 
 ## Cape.MarkupBuilder
+
+* Add `#on`. Usage:
+
+```javascript
+m.on('click', function(e) { this.addItem() }).span('Add');
+```
 
 ## Cape.DataStore
 
