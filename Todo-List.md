@@ -9,6 +9,8 @@
 
 ## Cape.Component
 
+* Remove `afterMount`.
+
 ## Cape.MarkupBuilder
 
 * Add `#on`. Usage:
