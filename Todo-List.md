@@ -10,6 +10,7 @@
 ## Cape.Component
 
 * Remove `afterMount`.
+* Remove `if (global.Cape.router) global.Cape.router.detach(this);`.
 
 ## Cape.MarkupBuilder
 
