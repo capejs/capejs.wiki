@@ -9,16 +9,7 @@
 
 ## Cape.Component
 
-* Remove `afterMount`.
-* Remove `if (global.Cape.router) global.Cape.router.detach(this);`.
-
 ## Cape.MarkupBuilder
-
-* Add `#on`. Usage:
-
-```javascript
-m.on('click', function(e) { this.addItem() }).span('Add');
-```
 
 ## Cape.DataStore
 
@@ -33,3 +24,4 @@ m.on('click', function(e) { this.addItem() }).span('Add');
 
 * Add `#historyBack` that calls `window.history.back()`. See [#7](https://github.com/oiax/capejs/pull/7)
 * Rails like named routes and `Router#navigate(obj, obj, ...)`.
+* Add `#beforeRefresh` and `#afterRefresh` callbacks to the `Component`.
