@@ -9,6 +9,8 @@
 
 ## Cape.Component
 
+* Better handling of check boxes. true, false, 1, 0.
+
 ## Cape.MarkupBuilder
 
 ## Cape.DataStore
