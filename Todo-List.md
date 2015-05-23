@@ -2,7 +2,6 @@
 
 ## Cape.*
 
-* Setup Travis CI.
 * Debug mode.
 * Write API docs.
 * Write tutorials.
