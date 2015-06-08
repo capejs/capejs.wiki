@@ -19,7 +19,7 @@
 
 ## Cape.RoutingMapper
 
-## Todo List (v1.1)
+## Todo List (v1.2)
 
 * Better handling of check boxes. true, false, 1, 0. Add `#is` method to `Cape.Component`.
 * Add `#historyBack` that calls `window.history.back()`. See [#7](https://github.com/oiax/capejs/pull/7)
