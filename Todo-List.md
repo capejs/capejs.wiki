@@ -33,7 +33,7 @@
 ## Todo List (v2.0)
 
 * Deprecate `Cape.extend`, `Cape.deepExtend`, and `Cape.merge` in favor of `node-extend`.
-* Deprecate `Cape.createComponentClass` and `Cape.createDataStoreClass`. 
+* (Pending) Deprecate `Cape.createComponentClass` and `Cape.createDataStoreClass`. 
 Developers are adviced to define classes like this:
 
 ```
