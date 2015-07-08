@@ -48,6 +48,6 @@ Developers are adviced to define classes like this:
     }
   });
 
-  window.TodoList = TodoList;
+  global.TodoList = TodoList;
 })(window);
 ```
