@@ -33,3 +33,21 @@
 ## Todo List (v2.0)
 
 * Deprecate `Cape.extend`, `Cape.deepExtend`, and `Cape.merge` in favor of `node-extend`.
+* Deprecate `Cape.createComponentClass` and `Cape.createDataStoreClass`. 
+Developers are adviced to define classes like this:
+
+```
+;(function(global) {
+  var TodoList = function TodoList() {
+    Cape.Component.apply(this, arguments);
+  }
+  Cape.extend(TodoList.prototype, Cape.Component.prototype);
+  Cape.extend(TodoList.prototype, {
+    render: function(m) {
+      ...
+    }
+  });
+
+  window.TodoList = TodoList;
+})(window);
+```
