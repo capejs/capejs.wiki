@@ -12,6 +12,10 @@
 
 ## Cape.DataStore
 
+## Cape.CollectionAgent
+
+* Add `namespace` and `parent` options. Remove the `pathPrefix` option.
+
 ## Cape.Router
 
 * Allow users to see the list of routes (debug mode).
