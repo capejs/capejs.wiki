@@ -4,7 +4,7 @@
 
 ## Cape.Component
 
-* Better handling of check boxes. true, false, 1, 0. Add `#is` method to `Cape.Component`.
+* Better handling of check boxes. true, false, 1, 0. Add `#bool` method to `Cape.Component`.
 
 ## Cape.MarkupBuilder
 
