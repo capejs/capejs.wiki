@@ -10,11 +10,8 @@
 
 ## Cape.CollectionAgent
 
-* `shallow` property
-
 ## Cape.ResourceAgent
 
-* `shallow` property
 * `id` property
 
 ## Cape.Router
