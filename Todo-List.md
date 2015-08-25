@@ -36,9 +36,10 @@
 
 ## Todo List (v2.0)
 
+* Rewrite all in ECMAScript 6.
 * Deprecate `Cape.extend`, `Cape.deepExtend`, and `Cape.merge` in favor of `node-extend`.
 * (Pending) Deprecate `Cape.createComponentClass` and `Cape.createDataStoreClass`. 
-Developers are adviced to define classes like this:
+Developers are advised to define classes like this:
 
 ```
 ;(function(global) {
