@@ -10,7 +10,12 @@
 
 ## Cape.CollectionAgent
 
-* Better handling of adapters.
+* `shallow` property
+
+## Cape.ResourceAgent
+
+* `shallow` property
+* `id` property
 
 ## Cape.Router
 
