@@ -12,6 +12,8 @@
 
 ## Cape.ResourceAgent
 
+* Add `#show` method.
+
 ## Cape.Router
 
 ## Cape.RoutingMapper
