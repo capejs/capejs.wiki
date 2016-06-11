@@ -18,12 +18,11 @@
 
 ## Cape.RoutingMapper
 
-## Todo List (v1.3)
+## Todo List (v1.5)
 
 * Add `#historyBack` that calls `window.history.back()`. See [#7](https://github.com/oiax/capejs/pull/7)
 * Rails like named routes and `Router#navigate(obj, obj, ...)`.
 * Add `#beforeRefresh` and `#afterRefresh` callbacks to the `Component`.
-* Require [node-extend](https://github.com/justmoon/node-extend)
 * Allow users to see the list of routes (debug mode).
 * Write tests on before navigation callbacks.
 
