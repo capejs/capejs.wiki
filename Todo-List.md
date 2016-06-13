@@ -12,9 +12,10 @@
 
 ## Cape.ResourceAgent
 
-* Add `#show` method.
-
 ## Cape.Router
+
+* The `#show` method should take the second argument (`params`).
+* The `#redirectTo` method should take the second argument (`params`) and the third argument (`options`) like `#navigateTo` method.
 
 ## Cape.RoutingMapper
 
