@@ -10,6 +10,8 @@
 
 ## Cape.CollectionAgent
 
+* Add `#show()` method.
+
 ## Cape.ResourceAgent
 
 ## Cape.Router
