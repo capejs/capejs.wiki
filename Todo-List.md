@@ -3,6 +3,7 @@
 ## Cape.*
 
 * `Cape.router` should have a _singleton_ instance of `Cape.Router` from the beginning.
+* `Cape.vars` should have an empty object, which users can set arbitrary object to. Deprecate `Router#vars`.
 
 ## Cape.Component
 
