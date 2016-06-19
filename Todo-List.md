@@ -2,9 +2,15 @@
 
 ## Cape.*
 
+* `Cape.router` should have a _singleton_ instance of `Cape.Router` from the beginning.
+
 ## Cape.Component
 
 ## Cape.MarkupBuilder
+
+* When `#on()` takes a string as second argument, it should bind the event to a function such as
+`function(e) { Cape.router.navigateTo(str) }`. 
+With this change, we can write like `m.onclick('articles').class('btn btn-default').span('Articles')`.
 
 ## Cape.DataStore
 
