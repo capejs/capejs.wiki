@@ -11,6 +11,7 @@
 * When `#on()` takes a string as second argument, it should bind the event to a function such as
 `function(e) { Cape.router.navigateTo(str) }`. 
 With this change, we can write like `m.onclick('articles').class('btn btn-default').span('Articles')`.
+    * Or, add `#linkTo(str)` method.
 
 ## Cape.DataStore
 
