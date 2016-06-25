@@ -59,3 +59,14 @@ Developers are advised to define classes like this:
   global.TodoList = TodoList;
 })(window);
 ```
+
+* `RoutingMapper` should take class itself instead of class name.
+
+```javascript
+router.draw(m => {
+  m.root(TopPage)
+  m.page('help', Help)
+  m.resources('users', Users, { only: [ 'index', 'show' ] })
+```
+
+> In ECMAScript 2015, the classes defined in global context are _not_ properties of global object `window`.
