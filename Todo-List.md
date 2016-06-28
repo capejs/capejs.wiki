@@ -70,3 +70,5 @@ router.draw(m => {
 ```
 
 > In ECMAScript 2015, the classes defined in global context are _not_ properties of global object `window`.
+
+* Deprecate `Cape.DataStore`.
